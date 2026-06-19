@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages]
+find = {}
+
+[project]
+name = "src"
+version = "0.1.0"
+authors = [
+  {name="Julian Ng-Kee-Kwong", email="julian.ngkeekwong@gmail.com"},
+]
+description="PFC-BG model"
+readme = "README.md"
+
+[tool.ruff.lint]
+ignore = ["F405"]
